@@ -82,7 +82,7 @@ The nozzle and cyclones use a little more now, only because more air flows throu
 | Body, 30 N push on the nozzle tip | 85,614 | 9.6 MPa | 1.69 mm |
 | Same | 101,815 | 9.7 MPa | 1.70 mm |
 | Clear bin, mouth fully blocked | 27,485 | 1.07 MPa | 0.087 mm |
-| Same | 50,993 | 1.08 MPa | 0.087 mm |
+| Same, finer around the hole | 77,113 | 1.09 MPa | 0.086 mm |
 
 Printed PETG often breaks somewhere above 25 MPa between layers. That is a general figure, not a test of this part.
 
