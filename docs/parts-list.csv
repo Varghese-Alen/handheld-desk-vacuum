@@ -1,0 +1,29 @@
+Item,Qty,Type,Specification,Notes
+P01 Nozzle,1,Print,"PETG, 0.4 mm nozzle, 0.2 mm layers","32 x 5 mm mouth"
+P02 Swirl cap,1,Print,PETG,"Locks the nozzle in the bin, turns the air sideways"
+P03 Clear bin,1,Print,"Clear PETG, 3 walls","Twist-off, O-ring sealed"
+P04 Cyclone core,1,Print,"PETG, 0.16 mm layers","Nine 16 mm cyclones; smooth inside walls matter"
+P05 Outlet plate,1,Print,PETG,"Twist lock into the body"
+P06 Pleated filter,1,Print and buy,"Printed frame P06F, plus H13-type pleated media, about 0.024 m2","Glue the pleats into the frame and seal all round"
+P07 Blower seal,1,Print,"TPU 95A, 2.5 mm thick","Seal and soft mount"
+P08 Front ring,1,Print,"PETG, black","Clamps the body halves"
+P09L Body left,1,Print,PETG,
+P09R Body right,1,Print,PETG,
+P10 Rear cap,1,Print,PETG,"24 air slots, clamps the body halves"
+P11 Base cap,1,Print,PETG,"Charging socket, clamps the handle"
+P12 Trigger,1,Print,"PETG, plum",
+B01 Blower with driver,1,Buy,"Wonsmart WS7040-12-X200, 12 V, with matching driver","Must be the 12 V version. The common 3D-printer kit is 24 V"
+B02 Cells 18650,3,Buy,"2500 mAh, 20 A, e.g. Samsung INR18650-25R, genuine","Have the pack spot-welded by a battery shop"
+B03 Protection board 3S,1,Buy,"3S, 12.6 V, 10 to 20 A, with balancing, up to 18 x 60 x 3 mm",Lies in the gap beside the cells
+B04 O-ring,3,Buy,"70 x 2 mm, silicone or NBR",Two on the core and one on the outlet plate
+B05 Charging socket,1,Buy,"5.5 x 2.1 mm DC panel socket, 8 mm hole",Check length behind the panel: 15 mm or less
+B06 Charger,1,Buy,"12.6 V, 2 A lithium charger (CC/CV)",Never use a plain 12 V adapter
+B07 Microswitch,1,Buy,"KW11-type lever switch, 5 A or more","Switches the driver, held behind the trigger"
+B08 Fuse,1,Buy,"10 A, inline",Close to the battery plus
+B09 Screws M2.5 x 8 self-tapping,3,Buy,For plastic,Outlet plate to core
+B10 Screws M2.5 x 6 self-tapping,4,Buy,For plastic,Caps
+B11 Screws M3 x 16 self-tapping,2,Buy,For plastic,Body halves
+B12 Screws M2 x 6 self-tapping,2,Buy,For plastic,Swirl cap to nozzle
+B13 Screws M2 x 10,3,Buy,Machine or self-tapping: match the blower holes,Blower
+B14 Wire 18 AWG silicone,1 m,Buy,Red and black,
+B15 Foam strip 1 mm,1,Buy,Closed cell,"Seat behind the filter"

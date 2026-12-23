@@ -1,0 +1,12 @@
+# only STEP and STL are shared as 3D files
+*
+!*/
+!*.step
+!*.stl
+!*.md
+!*.txt
+!*.csv
+!*.pdf
+!*.webp
+!*.svg
+!.gitignore

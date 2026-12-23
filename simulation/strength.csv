@@ -1,0 +1,5 @@
+part,load,mesh nodes,highest stress (MPa),largest movement (mm)
+Body and handle,30 N push on the nozzle tip,85614,9.6,1.69 at the nozzle tip
+Body and handle,30 N push on the nozzle tip,101815,9.7,1.70 at the nozzle tip
+Clear bin,6 kPa vacuum with the mouth blocked,27485,1.07,0.087
+Clear bin,6 kPa vacuum with the mouth blocked,50993,1.08,0.087

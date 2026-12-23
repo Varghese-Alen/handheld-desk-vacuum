@@ -1,0 +1,3 @@
+swirl cap,openings (mm),open area (mm2),pressure loss from desk to bin outlet at 14.3 m3/h (Pa),lowest and highest in the last 200 steps (Pa),spin speed in the bin (m/s)
+first,2 x 8 x 13,208,1923,1833 to 2016,5.0
+larger openings,2 x 10 x 15,300,1683,1645 to 1736,5.0

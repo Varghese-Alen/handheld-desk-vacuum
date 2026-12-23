@@ -1,0 +1,21 @@
+mesh,dust size (micron),particles followed,reached the dust ring,still circling when stopped,escaped,kept in the cyclone (%)
+coarse,0.5,472,82,0,390,17
+coarse,0.7,472,45,0,427,10
+coarse,1,472,26,0,446,6
+coarse,1.5,472,47,0,425,10
+coarse,2,472,169,0,303,36
+coarse,2.5,472,350,0,122,74
+coarse,3,472,447,0,25,95
+coarse,4,472,377,94,1,100
+coarse,5,472,276,196,0,100
+coarse,10,472,136,336,0,100
+fine,0.5,896,88,0,808,10
+fine,0.7,896,36,0,860,4
+fine,1,896,17,0,879,2
+fine,1.5,896,48,0,848,5
+fine,2,896,184,0,712,21
+fine,2.5,896,461,0,435,51
+fine,3,896,762,1,133,85
+fine,4,896,889,1,6,99
+fine,5,896,540,356,0,100
+fine,10,896,303,593,0,100
