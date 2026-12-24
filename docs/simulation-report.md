@@ -10,7 +10,9 @@ All results here are calculated. Nothing has been measured on a real machine yet
 | Sizing | MATLAB |
 | Airflow and dust | Ansys Fluent 2026 R1 |
 | Strength | Ansys Mechanical APDL 2026 R1 |
-| Mesh and pictures | Gmsh and ParaView |
+| Mesh | Gmsh |
+| Pictures and videos | ParaView and Blender |
+| Wiring | KiCad |
 
 ## 1. Airflow from the desk to the bin
 
@@ -30,7 +32,7 @@ The first run showed that the swirl cap wasted the most suction. So I made its t
 - The answer moves by up to 5 % because the swirl never fully settles. The table shows the average of the last 200 steps. The two ranges do not overlap.
 - The air clings to the upper side of the nozzle. A gentler angle there could help.
 
-[![Air through the front, first openings on top and larger ones below](../media/openings-before-after-anim.webp)](../media/openings-before-after.mp4)
+<a href="../media/openings-before-after-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/openings-before-after-anim-dark.webp"><img src="../media/openings-before-after-anim-light.webp" alt="Air through the front, first openings on top and larger ones below"></picture></a>
 
 First openings on top, larger ones below. Shown 40 times slower than real.
 
@@ -40,7 +42,7 @@ First openings on top, larger ones below. Shown 40 times slower than real.
 
 ![Pressure in one cyclone](../media/cyclone-pressure-light.webp)
 
-[![Air spinning inside one cyclone](../media/cyclone-air-anim.webp)](../media/cyclone-air.mp4)
+<a href="../media/cyclone-air-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/cyclone-air-anim-dark.webp"><img src="../media/cyclone-air-anim-light.webp" alt="Air spinning inside one cyclone"></picture></a>
 
 The moving air is shown 40 times slower than real.
 
@@ -87,7 +89,7 @@ The nozzle and cyclones use a little more now, only because more air flows throu
 
 | Body, bend drawn 10 times larger | Clear bin, bend drawn 100 times larger |
 |---|---|
-| [![The body bending under a push](../media/body-bending-anim.webp)](../media/body-bending.mp4) | [![The clear bin pulled inward by the vacuum](../media/bin-squeezed-anim.webp)](../media/bin-squeezed.mp4) |
+| <a href="../media/body-bending-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/body-bending-anim-dark.webp"><img src="../media/body-bending-anim-light.webp" alt="The body bending under a push"></picture></a> | <a href="../media/bin-squeezed-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/bin-squeezed-anim-dark.webp"><img src="../media/bin-squeezed-anim-light.webp" alt="The clear bin pulled inward by the vacuum"></picture></a> |
 
 | Part and load | Mesh points | Highest stress | Movement |
 |---|---|---|---|

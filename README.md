@@ -48,15 +48,28 @@ A small cordless vacuum for crumbs, dust and eraser bits on a desk. Most parts a
 
 | Air inside one cyclone | Before and after the larger openings |
 |---|---|
-| [![Air spinning inside one cyclone](media/cyclone-air-anim.webp)](media/cyclone-air.mp4) | [![Air through the front with small and larger openings](media/openings-before-after-anim.webp)](media/openings-before-after.mp4) |
+| <a href="media/cyclone-air-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="media/cyclone-air-anim-dark.webp"><img src="media/cyclone-air-anim-light.webp" alt="Air spinning inside one cyclone"></picture></a> | <a href="media/openings-before-after-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="media/openings-before-after-anim-dark.webp"><img src="media/openings-before-after-anim-light.webp" alt="Air through the front with small and larger openings"></picture></a> |
 
-Bright means fast. The air is shown 40 times slower than real. Click a clip for the full video.
+The scale shows the speed. The air is shown 40 times slower than real. Click a clip for the full video.
 
 | 3 kg push on the nozzle | Mouth fully blocked |
 |---|---|
-| [![The body bending under a push](media/body-bending-anim.webp)](media/body-bending.mp4) | [![The clear bin pulled inward by the vacuum](media/bin-squeezed-anim.webp)](media/bin-squeezed.mp4) |
+| <a href="media/body-bending-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="media/body-bending-anim-dark.webp"><img src="media/body-bending-anim-light.webp" alt="The body bending under a push"></picture></a> | <a href="media/bin-squeezed-light.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="media/bin-squeezed-anim-dark.webp"><img src="media/bin-squeezed-anim-light.webp" alt="The clear bin pulled inward by the vacuum"></picture></a> |
 
-Bright areas carry the most load. The bend is drawn 10 times larger for the body and 100 times larger for the bin.
+The scale shows the stress. The bend is drawn 10 times larger for the body and 100 times larger for the bin.
+
+### The numbers, and why they matter
+
+| Result | Number | Why it matters |
+|---|---|---|
+| Suction wasted in the front | 1920 Pa before, 1680 Pa now | What the machine wastes inside cannot lift dirt from the desk |
+| Air flow | 14.2 m³/h before, 14.5 m³/h now | More air at the same blower power. The gain is small, but it costs nothing |
+| Top air speed in a cyclone | over 25 m/s | Faster spin pushes dust harder to the wall |
+| Dust size where half is caught | about 2.5 µm, the formula said 0.7 | Dust caught here does not clog the filter |
+| Nozzle tip under a 3 kg push | moves 1.7 mm | If parts bend too much, the seals open and suction is lost |
+| Highest stress in the body | 9.7 MPa | Printed PETG often breaks somewhere above 25 MPa. That is a general figure |
+| Clear bin with the mouth blocked | moves 0.09 mm | Shows the bin can take the full pull of the blower |
+
 
 - The small cyclones waste about half the suction the first formula predicted.
 - The front of the machine wasted more than expected, mostly at the swirl cap.
@@ -64,6 +77,18 @@ Bright areas carry the most load. The bend is drawn 10 times larger for the body
 - Dust of 4 thousandths of a millimetre and larger stays in the cyclone. The finest dust needs the filter.
 
 More pictures, tables and limits are in the [simulation report](docs/simulation-report.md).
+
+## Software used
+
+| Software | Used for |
+|---|---|
+| Creo Parametric | 3D model |
+| MATLAB | Sizes, blower and battery |
+| Gmsh | Mesh for the simulations |
+| Ansys Fluent | Airflow and dust |
+| Ansys Mechanical APDL | Strength |
+| ParaView and Blender | Pictures and videos of the results |
+| KiCad | Wiring |
 
 ## Files
 
