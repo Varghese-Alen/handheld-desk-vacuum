@@ -46,6 +46,18 @@ A small cordless vacuum for crumbs, dust and eraser bits on a desk. Most parts a
   <img src="media/cyclone-lines-light.webp" alt="Airflow lines spinning inside one cyclone, solved in Ansys Fluent">
 </picture>
 
+| Air inside one cyclone | Before and after the larger openings |
+|---|---|
+| [![Air spinning inside one cyclone](media/cyclone-air-anim.webp)](media/cyclone-air.mp4) | [![Air through the front with small and larger openings](media/openings-before-after-anim.webp)](media/openings-before-after.mp4) |
+
+Bright means fast. The air is shown 40 times slower than real. Click a clip for the full video.
+
+| 3 kg push on the nozzle | Mouth fully blocked |
+|---|---|
+| [![The body bending under a push](media/body-bending-anim.webp)](media/body-bending.mp4) | [![The clear bin pulled inward by the vacuum](media/bin-squeezed-anim.webp)](media/bin-squeezed.mp4) |
+
+Bright areas carry the most load. The bend is drawn 10 times larger for the body and 100 times larger for the bin.
+
 - The small cyclones waste about half the suction the first formula predicted.
 - The front of the machine wasted more than expected, mostly at the swirl cap.
 - I made the two openings of the swirl cap larger and solved it again. The front now wastes about 12 % less, and the air in the bin spins just as fast.
@@ -63,7 +75,7 @@ Start with [Getting Started](Getting%20Started.md).
 | `cad/stl` | Print files in millimetres |
 | `docs` | Build and test guide, simulation report, design study, shopping list |
 | `simulation` | Result tables |
-| `media` | Pictures and the wiring diagram |
+| `media` | Pictures, simulation videos and the wiring diagram |
 
 ## Safety
 

@@ -30,11 +30,19 @@ The first run showed that the swirl cap wasted the most suction. So I made its t
 - The answer moves by up to 5 % because the swirl never fully settles. The table shows the average of the last 200 steps. The two ranges do not overlap.
 - The air clings to the upper side of the nozzle. A gentler angle there could help.
 
+[![Air through the front, first openings on top and larger ones below](../media/openings-before-after-anim.webp)](../media/openings-before-after.mp4)
+
+First openings on top, larger ones below. Shown 40 times slower than real.
+
 ## 2. One small cyclone
 
 ![Airflow lines in one cyclone](../media/cyclone-lines-light.webp)
 
 ![Pressure in one cyclone](../media/cyclone-pressure-light.webp)
+
+[![Air spinning inside one cyclone](../media/cyclone-air-anim.webp)](../media/cyclone-air.mp4)
+
+The moving air is shown 40 times slower than real.
 
 | Mesh | Cells | Pressure loss |
 |---|---|---|
@@ -76,6 +84,10 @@ The nozzle and cyclones use a little more now, only because more air flows throu
 ![Stress in the body](../media/stress-body-light.webp)
 
 ![Stress in the clear bin](../media/stress-bin-light.webp)
+
+| Body, bend drawn 10 times larger | Clear bin, bend drawn 100 times larger |
+|---|---|
+| [![The body bending under a push](../media/body-bending-anim.webp)](../media/body-bending.mp4) | [![The clear bin pulled inward by the vacuum](../media/bin-squeezed-anim.webp)](../media/bin-squeezed.mp4) |
 
 | Part and load | Mesh points | Highest stress | Movement |
 |---|---|---|---|

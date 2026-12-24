@@ -9,4 +9,5 @@
 !*.pdf
 !*.webp
 !*.svg
+!*.mp4
 !.gitignore
