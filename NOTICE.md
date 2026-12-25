@@ -1,6 +1,6 @@
 # Notices
 
-Handheld desk vacuum Cleaner (DV-1). Copyright 2026 Alen Mammen Varghese.
+Handheld desk vacuum cleaner (DV-1). Copyright 2026 Alen Mammen Varghese.
 
 The design files, documents and pictures are shared under CERN-OHL-P-2.0. See LICENSE.txt.
 

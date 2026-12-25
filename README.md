@@ -1,4 +1,4 @@
-# Handheld desk vacuum Cleaner
+# Handheld desk vacuum cleaner
 
 A small cordless vacuum for crumbs, dust and eraser bits on a desk. Most parts are 3D printed. The blower, cells and boards are ones you can buy.
 
