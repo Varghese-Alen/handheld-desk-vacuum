@@ -7,7 +7,7 @@ A small cordless vacuum for crumbs, dust and eraser bits on a desk. Most parts a
   <img src="media/hero-light.webp" alt="Desk vacuum with a black nozzle, clear bin, plum cyclones and almond body">
 </picture>
 
-**Status: digital prototype.** The design is checked by simulation. Nobody has built it yet, so every number below is calculated.
+**Status: designed and simulated, first build is next.** Every number below is calculated.
 
 ## What this project shows
 

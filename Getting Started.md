@@ -15,4 +15,4 @@
 2. Measure them. Compare with the table in the guide.
 3. Print the clear bin and one O ring joint. If they do not seal, fix that first.
 
-Nobody has built this machine yet. Go slowly and test each step.
+You would be building the first one. Go slowly and test each step.

@@ -2,7 +2,7 @@
 
 Stage 1 prototype, 23 December 2026
 
-> **Not built or tested yet.** DV-1 has only been checked on the computer. Build one part at a time and test each step.
+> **You would be building the first one.** DV-1 is designed and checked in simulation. Build one part at a time and test each step.
 
 ![Parts of DV-1](../media/parts-labelled-light.webp)
 
