@@ -2,6 +2,8 @@
 
 A small cordless vacuum for crumbs, dust and eraser bits on a desk. Most parts are 3D printed. The blower, cells and boards are ones you can buy.
 
+**[Project page](https://varghese-alen.github.io/#/project/handheld-desk-vacuum) · [Build and test guide](docs/build-and-test-guide.md) · [Simulation report](docs/simulation-report.md) · [Download](https://github.com/Varghese-Alen/handheld-desk-vacuum/archive/refs/heads/main.zip)**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/hero-dark.webp">
   <img src="media/hero-light.webp" alt="Desk vacuum with a black nozzle, clear bin, plum cyclones and almond body">
@@ -14,7 +16,7 @@ A small cordless vacuum for crumbs, dust and eraser bits on a desk. Most parts a
 - **Product design:** a shape that follows the air path and keeps the engineering visible.
 - **Airflow simulation:** the nozzle, bin and cyclone solved in Ansys Fluent, with dust grains followed through the air.
 - **Strength simulation:** the body and the clear bin solved in Ansys Mechanical APDL on two meshes each.
-- **Honest iteration:** the first formulas were compared with the simulation, and one part was redesigned.
+- **Redesign:** the simulation showed where my first formulas were wrong, so I changed the front of the machine and solved it again.
 
 ## At a glance
 
@@ -70,7 +72,6 @@ The scale shows the stress. The bend is drawn 10 times larger for the body and 1
 | Highest stress in the body | 9.7 MPa | Printed PETG often breaks somewhere above 25 MPa. That is a general figure |
 | Clear bin with the mouth blocked | moves 0.09 mm | Shows the bin can take the full pull of the blower |
 
-
 - The small cyclones waste about half the suction the first formula predicted.
 - The front of the machine wasted more than expected, mostly at the swirl cap.
 - I made the two openings of the swirl cap larger and solved it again. The front now wastes about 12 % less, and the air in the bin spins just as fast.
@@ -119,4 +120,4 @@ Lithium cells can catch fire. Use genuine cells, a protection board, a fuse and 
 
 The look was inspired by Dyson. This project is not made, approved or supported by Dyson. No patent search has been done.
 
-Designed by [Alen Mammen Varghese](https://varghese-alen.github.io). Read the story on [my site](https://varghese-alen.github.io/#/project/handheld-desk-vacuum).
+Designed by [Alen Mammen Varghese](https://varghese-alen.github.io).
